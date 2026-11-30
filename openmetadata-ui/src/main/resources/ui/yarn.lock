@@ -6756,12 +6756,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-resizable@npm:^3.0.8":
-  version: 3.0.8
-  resolution: "@types/react-resizable@npm:3.0.8"
+"@types/react-resizable@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "@types/react-resizable@npm:4.0.0"
   dependencies:
-    "@types/react": "npm:*"
-  checksum: 10c0/77d7896703531a32e8efdf0c7208c0f6af8eadf3d8dc5fd2b5e6032ed834f4d8ea52f14ebee8b39af6fb63642bbaacf785dd9962b1f284f070a63143251315fb
+    react-resizable: "npm:*"
+  checksum: 10c0/81d89661b7fc76fca5da6524d719d9e71855d4bf2f7286aff3d2d3c5257ed581a03ce877ee4831975a273bc8b44d0f909e66ed5b4f3b6b08698fbd3addb8623c
   languageName: node
   linkType: hard
 
@@ -14845,7 +14845,7 @@ __metadata:
     "@types/react": "npm:^18.2.55"
     "@types/react-dom": "npm:^18.2.19"
     "@types/react-grid-layout": "npm:^1.3.5"
-    "@types/react-resizable": "npm:^3.0.8"
+    "@types/react-resizable": "npm:^4.0.0"
     "@types/react-test-renderer": "npm:^18.3.1"
     "@types/reactjs-localstorage": "npm:^1.0.0"
     "@types/testing-library__jest-dom": "npm:^5.9.5"
@@ -14946,7 +14946,7 @@ __metadata:
     react-papaparse: "npm:^4.1.0"
     react-quill-new: "npm:^3.4.0"
     react-reflex: "npm:^4.1.0"
-    react-resizable: "npm:^3.1.3"
+    react-resizable: "npm:^4.0.2"
     react-router-dom: "npm:7.18.6"
     react-test-renderer: "npm:^18.2.0"
     reactflow: "npm:^11.10.2"
@@ -16536,7 +16536,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-resizable@npm:^3.0.5, react-resizable@npm:^3.1.3":
+"react-resizable@npm:*, react-resizable@npm:^4.0.2":
+  version: 4.0.2
+  resolution: "react-resizable@npm:4.0.2"
+  dependencies:
+    prop-types: "npm:15.x"
+    react-draggable: "npm:^4.5.0"
+  peerDependencies:
+    react: ">= 16.3"
+    react-dom: ">= 16.3"
+  checksum: 10c0/e8a47ee5c9c8c308a88c1eb79194574aa4d0d745ced95c29e4ebe72db3011d77fc238fee9691e2a52eff9d1f5b3424a757548a93217355056954645ae67fc266
+  languageName: node
+  linkType: hard
+
+"react-resizable@npm:^3.0.5":
   version: 3.1.3
   resolution: "react-resizable@npm:3.1.3"
   dependencies:
